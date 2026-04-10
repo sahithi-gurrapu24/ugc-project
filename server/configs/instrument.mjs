@@ -1,6 +1,6 @@
 import * as Sentry from "@sentry/node";
 
 Sentry.init({
-    dsn: "https://2d63f788ed9fd4c397602cc5f953c9f9@o4511194327482369.ingest.de.sentry.io/4511194340393040",
+    dsn: "https://c67b3c5a2efb9811f6afa71ef7a24d53@o4511194327482369.ingest.de.sentry.io/4511194806354000",
     sendDefaultPii: true,
 });
